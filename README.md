@@ -165,6 +165,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 - [atuin](https://atuin.sh/) magical shell history and search with optional sync and backup
 - [spotify_player](https://github.com/aome510/spotify-player) if you're going to vibe code, you need the vibes! Terminal music player
 - [github cli](https://github.com/github) ([docs](https://cli.github.com/)) brings GitHub to the terminal
+- [just](https://github.com/casey/just) ([docs](https://just.systems/man/en/)) A command runner: project commands as named recipes in a justfile. make's ergonomics without make's build semantics — no tabs, no .PHONY, and `just --list` documents itself (Rust)
 
 ### UX
 
@@ -232,7 +233,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
   - [Svelte](https://github.com/sveltejs/svelte) (https://svelte.dev/) Cybernetically enhanced web apps (less verbosity than React - uses compiler)
   - [React](https://github.com/facebook/react) (https://reactjs.org/) A JavaScript library for building user interfaces
   - [Remix](https://github.com/remix-run/remix) (https://remix.run) Full stack web framework - loads data in parallel on the server and sends a fully formed HTML document.
-  - [Ink](https://github.com/vadimdemedes/ink) Build interactive CLI tools using the React framework
+  - [Ink](https://github.com/vadimdemedes/ink) Build interactive CLI tools using the React framework 
   - Component Libraries:
     - [shadcn/ui](https://github.com/shadcn-ui/ui) (https://ui.shadcn.com/) Beautifully designed components you copy and paste into your apps, built on Radix UI and Tailwind CSS
     - [Material UI](https://github.com/mui/material-ui) (https://mui.com/) Comprehensive React component library implementing Google's Material Design
@@ -297,7 +298,6 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 #### Gleam
 
 - [Awesome Gleam](https://github.com/gleam-lang/awesome-gleam)
-
 #### C++
 
 - [Google Test](https://github.com/google/googletest) (google.github.io/googletest/) A unit testing framework based on xUnit from Google
@@ -412,7 +412,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 - [Inside Rust Blog](https://blog.rust-lang.org/) Rust Language blog
 - [evcxr](https://github.com/evcxr/evcxr/tree/main/evcxr_repl) () A Rust REPL using the evxcr evaluation context
 - Formatting and Linting:
-	- [clippy](https://github.com/rust-lang/rust-clippy) ([clippy](https://rust-lang.github.io/rust-clippy/)) A collection of lints to catch common mistakes and improve your [Rust](https://github.com/rust-lang/rust) code.
+	- [clippy](https://github.com/rust-lang/rust-clippy) ([clippy](https://rust-lang.github.io/rust-clippy/)) A collection of lints to catch common mistakes and improve your [Rust](https://github.com/rust-lang/rust) code.
 - Serialization:
 	- [serde](https://github.com/serde-rs/serde) ([serde](https://crates.io/crates/serde)): serialization/deserialization
 - Web:
@@ -426,7 +426,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 
 #### Zig
 
-- Zig https://ziglang.org/ A general-purpose programming language and toolchain for maintaining **robust**, **optimal** and **reusable** software
+- Zig https://ziglang.org/ A general-purpose programming language and toolchain for maintaining **robust**, **optimal** and **reusable** software
 - [Zig Langage Reference](https://ziglang.org/documentation/master/) 
 
 #### IaC
@@ -544,8 +544,8 @@ Personally curated and opinionated collection of awesome engineering, coding & s
   - [VSCode Icons](https://github.com/vscode-icons/vscode-icons) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons)) Icons for Visual Studio Code
   - [VisualVM](https://github.com/oracle/visualvm) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=oracle-labs-graalvm.visualvm-vscode)) Integrates the [VisualVM](https://visualvm.github.io/ "https://visualvm.github.io") monitoring and troubleshooting tool into Visual Studio Code
   - [ESLint](https://github.com/Microsoft/vscode-eslint) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)) Integrate ESLint into VS Code
-  - [Swift](https://github.com/swiftlang/vscode-swift) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode)) Swift language support for VS Code including debugging, code completion, and package management
   - [Zig](https://github.com/ziglang/vscode-zig) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=ziglang.vscode-zig)) Zig Language support for VS Code
+  - [Swift](https://github.com/swiftlang/vscode-swift) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode)) Swift language support for VS Code including debugging, code completion, and package management
 
 - AI Assistants:
 
@@ -680,7 +680,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 - [Data Structures and Algorithms](https://www.goodreads.com/author/show/15693.Michael_T_Goodrich) by **Michael T Goodrich** - Books on data structures and algorithms - your basic recipes and building blocks for solving software engineering problems. Many data structures these are first class in modern languages but when you understand them in a more abstract way then you'll make the right decisions about which to use and when.
 
   <div id="container" style="display: inline">
-    <a href="https://www.goodreads.com/author/show/15693.Michael_T_Goodrich"><img src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1386920652i/27842.jpg" width="150"/></a><a href="https://www.goodreads.com/author/show/15693.Michael_T_Goodrich"><img src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1361147120i/13838796.jpg" width="150"/></a><a href="https://www.goodreads.com/author/show/15693.Michael_T_Goodrich"><img alt="Data Structures and Algorithms" src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1347939315i/7405645.jpg" width="150"/></a>
+    <a href="https://www.goodreads.com/author/show/15693.Michael_T_Goodrich"><img alt="Data Structures and Algorithms" src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1386920652i/27842.jpg" width="150"/></a><a href="https://www.goodreads.com/author/show/15693.Michael_T_Goodrich"><img alt="Data Structures and Algorithms" src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1361147120i/13838796.jpg" width="150"/></a><a href="https://www.goodreads.com/author/show/15693.Michael_T_Goodrich"><img alt="Data Structures and Algorithms" src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1347939315i/7405645.jpg" width="150"/></a>
   </div>
 
 
