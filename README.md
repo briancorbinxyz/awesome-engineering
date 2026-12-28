@@ -38,14 +38,13 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 ### AI
 
 - Chats:
-  - [OpenAI](https://chat.openai.com/) AI Chatbot
+  - [OpenAI](https://chatgpt.com/) AI Chatbot
   - [Claude](https://claude.ai/chats) AI Chatbot
 - Code Review:
   [WhatTheDiff](https://whatthediff.ai/) AI Code Review and Changelogs
 - CLIs:
-  - [node-chatgpt-api](https://github.com/waylaidwanderer/node-chatgpt-api) Interact with ChatGPT on CLI or over REST
-  - [Gemini](https://github.com/google-gemini/gemini-cli) ([Docs](https://cloud.google.com/gemini/docs/codeassist/gemini-cli)) Gemini CLI Code Assist
-  - [Claude Code](https://github.com/anthropics/claude-code) ([Docs](https://docs.anthropic.com/en/docs/claude-code)) Anthropic's agentic coding tool - CLI, VS Code extension, and web app
+  - [Gemini](https://github.com/google-gemini/gemini-cli) ([Docs](https://docs.cloud.google.com/gemini/docs/codeassist/gemini-cli)) Gemini CLI Code Assist (individual plans moved to [Antigravity CLI](https://github.com/google-antigravity/antigravity-cli) in June 2026; still works with paid API keys and enterprise plans)
+  - [Claude Code](https://github.com/anthropics/claude-code) ([Docs](https://code.claude.com/docs)) Anthropic's agentic coding tool - CLI, VS Code extension, and web app
 - LLMs:
   - [Ollama](https://github.com/ollama/ollama) Run large language models locally (https://ollama.com/download)
 - Frameworks:
@@ -77,7 +76,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 
 ### Courses
 
-- [Exercism](https://exercism.io/) Learn to code by solving problems
+- [Exercism](https://exercism.org/) Learn to code by solving problems
 - [Project Euler](https://projecteuler.net/) Solve math problems using computational algorithms
 
 ### Culture
@@ -87,9 +86,9 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 ### Design
 - [Figma](https://www.figma.com/) The defacto online UX/prototyping tool
 - [Figjam](https://www.figma.com/figjam/): Collaborative whiteboarding and meetings from the creators of Figma with great usability
-- [Lucidspark](https://lucidspark.com/) Collaborative tool / virtual whiteboard for visual planning and ideation, remote meetings, story mapping, and brainstorming
-- [Lucidchart](https://www.lucidchart.com/) Collaborative design tool for creating architectural diagrams and flowcharts
-- [Mermaid](https://mermaid-js.github.io/mermaid/#/) Markdown-like syntax for generating flowcharts, sequence diagrams, class diagrams, gantt charts and more
+- [Lucidspark](https://lucid.co/lucidspark/) Collaborative tool / virtual whiteboard for visual planning and ideation, remote meetings, story mapping, and brainstorming
+- [Lucidchart](https://lucid.co/lucidchart) Collaborative design tool for creating architectural diagrams and flowcharts
+- [Mermaid](https://mermaid.js.org/) Markdown-like syntax for generating flowcharts, sequence diagrams, class diagrams, gantt charts and more
 - [PlantUML](https://plantuml.com/) UML diagrams for documentation and design utilizing notation to generate them
 - [sequencediagram.org](https://sequencediagram.org/) Use notation to create sequence diagrams (similar to PlantUML)
 - [draw.io](https://www.draw.io/) Open source diagramming tool
@@ -104,18 +103,17 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 ### Documentation
 - [devdocs.io](https://devdocs.io) API documentation for all popular programming languages and frameworks. Includes instant search and works offline too.
 - [aws command line](https://aws.amazon.com/cli/) Official AWS CLI documentation
-- [mojo stdlib](https://docs.modular.com/mojo/stdlib) Mojo stand library reference documentation
-- [gleam stdlib](https://hexdocs.pm/gleam_stdlib/) Gleam standard library documentation
+- [mojo stdlib](https://mojolang.org/docs/std/) Mojo stand library reference documentation
+- [gleam stdlib](https://gleam-stdlib.hexdocs.pm/) Gleam standard library documentation
 - [cssreference.io](https://cssreference.io/) CSS reference
 - [htmlreference.io](https://htmlreference.io/) HTML reference
-- [aws command line](https://aws.amazon.com/cli/) Official AWS CLI documentation
-- [macOs command line](https://ss64.com/mac/)A-Z Index of the **Apple macOS** command line (macOS bash)
+- [macOs command line](https://ss64.com/mac/) A-Z Index of the **Apple macOS** command line (macOS bash)
 - [linux command line](https://ss64.com/bash/) A-Z Index of the **Linux** command line: bash + utilities
 - [powershell command line](https://ss64.com/ps/) An A-Z Index of Windows **PowerShell** command
 - [protobuf.dev](https://protobuf.dev/) Reference for Protocol Buffers: language-neutral, platform-neutral extensible mechanisms for serializing structured data.
 - [Truffle](https://www.graalvm.org/latest/graalvm-as-a-platform/language-implementation-framework/): An open-source library for building tools and programming languages implementations as interpreters for self-modifying Abstract Syntax Tree
 - [GraalVM](https://www.graalvm.org/latest/reference-manual/java/): Advanced JDK with AOT cmpilation
-- [GraalPy](https://www.graalvm.org/latest/reference-manual/python/): Python on the JVM / Native
+- [GraalPy](https://graalpy.org/python-developers/docs/): Python on the JVM / Native
 - [Tailwind Cheat Sheet](https://nerdcave.com/tailwind-cheat-sheet): Tailwind cheat sheets
 - [Astro Starlight](https://starlight.astro.build/): Documentation framework built on Astro: Markdown/MDX in your repo, built-in search, and component overrides for custom layouts
 
@@ -129,7 +127,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 
 - [Cookiecutter](https://github.com/cookiecutter/cookiecutter) (https://cookiecutter.readthedocs.io/en/latest/) A command-line utility that creates projects from cookiecutters (project templates)
 - [Yeoman](https://github.com/yeoman/yo) (https://yeoman.io) A set of tools for automating the creation of projects, templates, boilerplates, modules and applications.
-- [Gitpod](https://github.com/gitpod-io/gitpod) (https://www.gitpod.io) Developer platform for on-demand cloud development environments to create software faster and more securely
+- [Ona](https://github.com/gitpod-io/gitpod) (https://ona.com) (formerly Gitpod) Developer platform for on-demand cloud development environments to create software faster and more securely
 
 ### Specification Driven Development (SDD)
 
@@ -145,10 +143,10 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 
 ### Terminal Tools
 
-- [httpie](https://httpie.org/) Alternative for cURL, wget
+- [httpie](https://httpie.io/) Alternative for cURL, wget
 - [jq](https://github.com/jqlang/jq) Command-line JSON processor
 - [yq](https://github.com/kislyuk/yq) Command-line YAML processor (Also installs xq for XML and tomlq for TOML)
-- [fkill]() Cross-platform process killer
+- [fkill](https://github.com/sindresorhus/fkill-cli) Cross-platform process killer
 - [pay-respects](https://github.com/iffse/pay-respects) Suggests corrections for the command you intended that just failed (Rust)
 - [colorls](https://github.com/athityakumar/colorls) Nice ls with colorful output
 - [lsd](https://github.com/lsd-rs/lsd) A Rust implementation of ls inspired by colorls
@@ -164,7 +162,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 - [websocat](https://github.com/vi/websocat) like cURL / netstat but for websockets
 - [atuin](https://atuin.sh/) magical shell history and search with optional sync and backup
 - [spotify_player](https://github.com/aome510/spotify-player) if you're going to vibe code, you need the vibes! Terminal music player
-- [github cli](https://github.com/github) ([docs](https://cli.github.com/)) brings GitHub to the terminal
+- [github cli](https://github.com/cli/cli) ([docs](https://cli.github.com/)) brings GitHub to the terminal
 - [just](https://github.com/casey/just) ([docs](https://just.systems/man/en/)) A command runner: project commands as named recipes in a justfile. make's ergonomics without make's build semantics — no tabs, no .PHONY, and `just --list` documents itself (Rust)
 
 ### UX
@@ -183,7 +181,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 
 - Jenkins:
   - Plugins:
-    - [BlueOcean](https://github.com/jenkinsci/blueocean-plugin) (https://plugins.jenkins.io/blueocean) Blue Ocean is a replacement interface for Jenkins that provides a modern and intuitive interface for navigating and interacting with Jenkins.
+    - [BlueOcean](https://github.com/jenkinsci/blueocean-plugin) (https://plugins.jenkins.io/blueocean) Blue Ocean (deprecated, maintenance only) is a replacement interface for Jenkins that provides a modern and intuitive interface for navigating and interacting with Jenkins.
 
 ### Languages
 
@@ -222,7 +220,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 
   - [npm](https://www.npmjs.com/): The package manager for JavaScript
 - DB:
-	- [Prisma](https://github.com/prisma/prisma) (https://www.prisma.io) Full ORM for interacting with databases.
+	- [Prisma](https://github.com/prisma/orm) (https://www.prisma.io) Full ORM for interacting with databases.
 	- [Kysely](https://github.com/kysely-org/kysely) (https://kysely.dev) Typescript SQL query builder
 	- [Drizzle](https://github.com/drizzle-team/drizzle-orm) (https://orm.drizzle.team) Lightweight and performant ORM for interacting with databases
 - Testing:
@@ -231,7 +229,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 
 - UI:
   - [Svelte](https://github.com/sveltejs/svelte) (https://svelte.dev/) Cybernetically enhanced web apps (less verbosity than React - uses compiler)
-  - [React](https://github.com/facebook/react) (https://reactjs.org/) A JavaScript library for building user interfaces
+  - [React](https://github.com/react/react) (https://react.dev/) A JavaScript library for building user interfaces
   - [Remix](https://github.com/remix-run/remix) (https://remix.run) Full stack web framework - loads data in parallel on the server and sends a fully formed HTML document.
   - [Ink](https://github.com/vadimdemedes/ink) Build interactive CLI tools using the React framework 
   - Component Libraries:
@@ -239,7 +237,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
     - [Material UI](https://github.com/mui/material-ui) (https://mui.com/) Comprehensive React component library implementing Google's Material Design
     - [Ant Design](https://github.com/ant-design/ant-design) (https://ant.design/) Enterprise-class UI design language and React component library
   - Charts:
-    - [Recharts](https://github.com/recharts/recharts) (https://recharts.org/) Composable charting library built on React components and D3
+    - [Recharts](https://github.com/recharts/recharts) (https://recharts.github.io/) Composable charting library built on React components and D3
 - CLI:
   - [Chalk](https://github.com/chalk/chalk) (https://www.npmjs.com/package/chalk) Terminal string styling done right
   - Formatting:
@@ -248,13 +246,13 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 	- [ESLint](https://github.com/eslint/eslint) (https://eslint.org) Statically analyzes your code to quickly find problems
 - Animation:
 	- [React-Spring](https://github.com/pmndrs/react-spring) (https://www.react-spring.dev/) Naturally fluid physics-based animations
-	- [Framer-Motion](https://github.com/framer/motion) (https://www.framer.com/motion) Declarative production-ready animation and gesture library for React
+	- [Motion](https://github.com/motiondivision/motion) (https://motion.dev/) (formerly Framer Motion) Declarative production-ready animation and gesture library for React
 - [React-Router](https://github.com/remix-run/react-router) (https://reactrouter.com/) Declarative routing for React
 
 #### Python
 
 - [Awesome Python](https://github.com/vinta/awesome-python)
-- [FastAPI](https://github.com/tiangolo/fastapi) (https://fastapi.tiangolo.com/) Modern, fast web framework for building APIs with Python based on standard type hints
+- [FastAPI](https://github.com/fastapi/fastapi) (https://fastapi.tiangolo.com/) Modern, fast web framework for building APIs with Python based on standard type hints
   - [Tutorial](https://fastapi.tiangolo.com/tutorial/): Comprehensive guide to FastAPI features
   - [fastapi.middleware.cors](https://fastapi.tiangolo.com/tutorial/cors/): Cross-Origin Resource Sharing support
   - [fastapi.security](https://fastapi.tiangolo.com/tutorial/security/): Authentication and authorization
@@ -266,7 +264,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
   - [python-multipart](https://fastapi.tiangolo.com/tutorial/request-files/): File upload handling
   - [python-jose](https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/): JWT token handling
   - [passlib](https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/#password-hashing): Password hashing
-  - [pydantic](https://docs.pydantic.dev/): Data validation using Python type annotations
+  - [pydantic](https://pydantic.dev/docs/): Data validation using Python type annotations
   - [alembic](https://alembic.sqlalchemy.org/): Database migrations
   - [celery](https://docs.celeryq.dev/): Distributed task queue
   - [redis](https://redis.io/docs/): Caching and message broker
@@ -276,23 +274,23 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 - [Poetry](https://github.com/python-poetry/poetry) (https://python-poetry.org/) Python dependency management and packaging made easy
 - [Pip](https://github.com/pypa/pip) (https://pip.pypa.io/en/stable/) Package manager for Python
 - [Autopep8](https://github.com/hhatto/autopep8) (https://pypi.org/project/autopep8/) AutoPEP8 is a tool that automatically formats Python code to conform to the PEP 8 style guide
-- [Pylint](https://github.com/PyCQA/pylint) (https://www.pylint.org/) Python code static checker
+- [Pylint](https://github.com/pylint-dev/pylint) (https://www.pylint.org/) Python code static checker
 - [Black](https://github.com/psf/black) (https://black.readthedocs.io/en/stable/) The uncompromising Python code formatter
 - [Pandas](https://github.com/pandas-dev/pandas) (https://pandas.pydata.org/) Data analysis and manipulation tool
 - [Scikit-learn](https://github.com/scikit-learn/scikit-learn) (https://scikit-learn.org/stable/) Machine learning library for Python
 - [PyTorch](https://github.com/pytorch/pytorch) (https://pytorch.org/) an open source machine learning (ML) framework based on the Python for Deep Learning
-- [Taichi](https://github.com/taichi-dev/taichi) (https://docs.taichi.graphics/) Python-based scientific computing uses JIT compilation to offload the Python source code to native GPU or CPU instructions for performance
+- [Taichi](https://github.com/taichi-dev/taichi) (https://docs.taichi-lang.org/) Python-based scientific computing uses JIT compilation to offload the Python source code to native GPU or CPU instructions for performance
 - [Requests](https://github.com/psf/requests) (https://requests.readthedocs.io/en/master/) Python HTTP Requests for Humans
 - [Beautiful Soup](https://git.launchpad.net/beautifulsoup) (https://www.crummy.com/software/BeautifulSoup/bs4/doc/) Pull data out of HTML and XML files - the go-to library for web scraping and parsing (`pip install beautifulsoup4`)
 - [Cookiecutter](https://github.com/cookiecutter/cookiecutter) (https://cookiecutter.readthedocs.io/en/latest/) A command-line utility that creates projects from cookiecutters (project templates)
 - [Playwright](https://github.com/microsoft/playwright) (https://playwright.dev/) Cross-language browser testing and automation framework
-- [Pendulum](https://github.com/sdispater/pendulum) (https://pendulum.eustace.io) Python datetimes made easy
+- [Pendulum](https://github.com/python-pendulum/pendulum) (https://pendulum.eustace.io) Python datetimes made easy
 - [Python-dotenv](https://github.com/theskumar/python-dotenv) (https://pypi.org/project/python-dotenv/) Read key-value pairs from a .env file and set them as environment variables
 - Homebrew / Niche Libraries:
   - [Anki CozmoSDK](https://github.com/anki/cozmo-python-sdk) (https://data.bit-bots.de/cozmo_sdk_doc/cozmosdk.anki.com/docs/index.html) Little robot - Cozmo SDK for python
   - [PyCozmo](https://github.com/zayfod/pycozmo) (https://pycozmo.readthedocs.io/en/stable/overview.html) Python SDK for the Cozmo robot in pure python
   - [PyATV](https://github.com/postlund/pyatv) (https://pyatv.dev/) Python library to interface with Apple TV
-  - [Crayons](https://github.com/MasterOdin/crayons) (https://pypi.org/project/crayons/) Terminal string styling for Python (built atop colorama)
+  - [Crayons](https://github.com/kennethreitz/crayons) (https://pypi.org/project/crayons/) Terminal string styling for Python (built atop colorama)
 
 
 #### Gleam
@@ -317,35 +315,35 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 - [SDKMan!](https://github.com/sdkman/sdkman-cli) (https://sdkman.io/) SDK version manager for the JDK and Java ecosystem
 - [Spring Boot](https://github.com/spring-projects/spring-boot) (https://spring.io/projects/spring-boot) Spring Boot makes it easy to create stand-alone, production-grade Spring based Applications that you can "just run"
 
-  - [Starters](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#using.build-systems.starters) The complete catalog of Spring Boot starters
-  - [spring-boot-starter-actuator](https://docs.spring.io/spring-boot/docs/current/reference/html/actuator.html): production-ready features like health checks, metrics, and monitoring
-  - [spring-boot-starter-web](https://docs.spring.io/spring-boot/docs/current/reference/html/web.html): build web applications including RESTful with Spring MVC
-  - [spring-boot-starter-security](https://docs.spring.io/spring-boot/docs/current/reference/html/web.html#web.security): authentication and authorization support
-  - [spring-boot-starter-data-jpa](https://docs.spring.io/spring-boot/docs/current/reference/html/data.html#data.sql.jpa-and-spring-data): JPA persistence with Hibernate
-  - [spring-boot-starter-graphql](https://docs.spring.io/spring-graphql/docs/current/reference/html/): GraphQL support with Spring for GraphQL
-  - [spring-boot-starter-validation](https://docs.spring.io/spring-boot/docs/current/reference/html/io.html#io.validation): bean validation with Hibernate Validator
-  - [spring-boot-starter-test](https://docs.spring.io/spring-boot/docs/current/reference/html/features.html#features.testing): testing support with JUnit Jupiter, Hamcrest, and Mockito
-  - [spring-boot-starter-cache](https://docs.spring.io/spring-boot/docs/current/reference/html/io.html#io.caching): caching support
-  - [spring-boot-starter-oauth2-client](https://docs.spring.io/spring-boot/docs/current/reference/html/web.html#web.security.oauth2): OAuth2/OIDC authentication
+  - [Starters](https://docs.spring.io/spring-boot/reference/using/build-systems.html#using.build-systems.starters) The complete catalog of Spring Boot starters
+  - [spring-boot-starter-actuator](https://docs.spring.io/spring-boot/reference/actuator/index.html): production-ready features like health checks, metrics, and monitoring
+  - [spring-boot-starter-web](https://docs.spring.io/spring-boot/reference/web/index.html): build web applications including RESTful with Spring MVC
+  - [spring-boot-starter-security](https://docs.spring.io/spring-boot/reference/web/spring-security.html): authentication and authorization support
+  - [spring-boot-starter-data-jpa](https://docs.spring.io/spring-boot/reference/data/sql.html#data.sql.jpa-and-spring-data): JPA persistence with Hibernate
+  - [spring-boot-starter-graphql](https://docs.spring.io/spring-graphql/reference/): GraphQL support with Spring for GraphQL
+  - [spring-boot-starter-validation](https://docs.spring.io/spring-boot/reference/io/validation.html): bean validation with Hibernate Validator
+  - [spring-boot-starter-test](https://docs.spring.io/spring-boot/reference/testing/index.html): testing support with JUnit Jupiter, Hamcrest, and Mockito
+  - [spring-boot-starter-cache](https://docs.spring.io/spring-boot/reference/io/caching.html): caching support
+  - [spring-boot-starter-oauth2-client](https://docs.spring.io/spring-boot/reference/web/spring-security.html#web.security.oauth2): OAuth2/OIDC authentication
   - [spring-boot-starter-websocket](https://docs.spring.io/spring-framework/reference/web/websocket.html): WebSocket messaging support
   - [spring-boot-starter-webflux](https://docs.spring.io/spring-framework/reference/web/webflux.html): reactive web applications with Spring WebFlux
-  - [spring-boot-starter-amqp](https://docs.spring.io/spring-boot/docs/current/reference/html/messaging.html#messaging.amqp): messaging with RabbitMQ
+  - [spring-boot-starter-amqp](https://docs.spring.io/spring-boot/reference/messaging/amqp.html): messaging with RabbitMQ
   - [spring-boot-starter-data-redis](https://docs.spring.io/spring-data/redis/reference/redis.html): Redis support for caching and messaging
-  - [spring-cloud-starter](https://docs.spring.io/spring-cloud/docs/current/reference/html/): core Spring Cloud support for service discovery and config
-  - [spring-cloud-starter-netflix-eureka-client](https://docs.spring.io/spring-cloud-netflix/docs/current/reference/html/): service registration and discovery with Eureka
-  - [spring-cloud-starter-gateway](https://docs.spring.io/spring-cloud-gateway/docs/current/reference/html/): API gateway built on Spring WebFlux
-  - [spring-cloud-starter-circuitbreaker-resilience4j](https://docs.spring.io/spring-cloud-circuitbreaker/docs/current/reference/html/): circuit breaker pattern with Resilience4j
+  - [spring-cloud-starter](https://docs.spring.io/spring-cloud-release/reference/): core Spring Cloud support for service discovery and config
+  - [spring-cloud-starter-netflix-eureka-client](https://docs.spring.io/spring-cloud-netflix/reference/): service registration and discovery with Eureka
+  - [spring-cloud-starter-gateway](https://docs.spring.io/spring-cloud-gateway/reference/): API gateway built on Spring WebFlux
+  - [spring-cloud-starter-circuitbreaker-resilience4j](https://docs.spring.io/spring-cloud-circuitbreaker/reference/): circuit breaker pattern with Resilience4j
   - [spring-boot-starter-data-elasticsearch](https://docs.spring.io/spring-data/elasticsearch/reference/elasticsearch.html): Elasticsearch integration
-  - [spring-boot-starter-quartz](https://docs.spring.io/spring-boot/docs/current/reference/html/io.html#io.quartz): sophisticated job scheduling
-  - [spring-ai-ollama-spring-boot-starter](https://docs.spring.io/spring-ai/reference/api/) spring ai using ollama models
-  - [spring-ai-openai-spring-boot-starter](https://docs.spring.io/spring-ai/reference/api/) spring ai using openai-compatible models
+  - [spring-boot-starter-quartz](https://docs.spring.io/spring-boot/reference/io/quartz.html): sophisticated job scheduling
+  - [spring-ai-starter-model-ollama](https://docs.spring.io/spring-ai/reference/integrations/models/ollama/chat.html) spring ai using ollama models
+  - [spring-ai-starter-model-openai](https://docs.spring.io/spring-ai/reference/integrations/models/openai/chat.html) spring ai using openai-compatible models
 - [PicoCLI](https://github.com/remkop/picocli) (https://picocli.info/) A mighty tiny command line interface for Java
 - [Open-Rewrite](https://github.com/openrewrite) (https://docs.openrewrite.org/) Large-scale automated code refactoring and technical debt elimination ecosystem
 - Testing:
-  - [assertj](https://github.com/joel-costigliola/assertj-core) (https://assertj.github.io/doc/) Assertion library for Java
+  - [assertj](https://github.com/assertj/assertj) (https://docs.assertj.dev/) Assertion library for Java
   - [hamcrest](https://github.com/hamcrest/JavaHamcrest) (https://hamcrest.org/JavaHamcrest/) Matcher library for Java
-  - [TestNG](https://github.com/cbeust/testng) (https://testng.org/) Testing framework for Java (preferred)
-  - [JUnit](https://github.com/junit-team/junit5) (https://junit.org/junit5/) Testing framework for Java
+  - [TestNG](https://github.com/testng-team/testng) (https://testng.org/) Testing framework for Java (preferred)
+  - [JUnit](https://github.com/junit-team/junit-framework) (https://junit.org/junit5/) Testing framework for Java
   - [Cucumber](https://github.com/cucumber/cucumber-jvm) (https://cucumber.io/) Behavior-Driven Development for Java
   - [Selenium](https://github.com/SeleniumHQ/selenium) (https://www.selenium.dev/) Browser automation framework ideal for testing
   - [Playwright](https://github.com/microsoft/playwright) (https://playwright.dev/) Cross-language browser testing and automation framework
@@ -360,7 +358,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
   - [google-java-format](https://github.com/google/google-java-format) Reformats Java source to Google Java Style; pairs with Spotless
   - [Checkstyle](https://github.com/checkstyle/checkstyle) (https://checkstyle.org/) Configurable checker for Java coding standards such as naming and method length
   - [Error Prone](https://github.com/google/error-prone) (https://errorprone.info/) Compiler plugin that catches common Java mistakes at build time, with suggested fixes
-  - [NullAway](https://github.com/uber/NullAway) Fast Error Prone plugin that fails the build on likely NullPointerExceptions; understands JSpecify
+  - [NullAway](https://github.com/apache/nullaway) Fast Error Prone plugin that fails the build on likely NullPointerExceptions; understands JSpecify
   - [JSpecify](https://github.com/jspecify/jspecify) (https://jspecify.dev) Standard nullness annotations for Java (`@NullMarked`, `@Nullable`)
   - [Checker Framework](https://github.com/typetools/checker-framework) (https://checkerframework.org) Pluggable type checkers, including a complete nullness checker (slower than NullAway)
 - Security and Supply Chain:
@@ -372,7 +370,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
   - [RxJava](https://github.com/ReactiveX/RxJava) (https://github.com/ReactiveX/RxJava/wiki) Reactive Extensions for the JVM
 - Profiling and Analysis:
 	- [VisualVM](https://github.com/oracle/visualvm) (https://visualvm.github.io/) JVM profiling 
-	- [Eclipse Memory Analyzer](https://github.com/eclipse-mat/mat)(https://projects.eclipse.org/projects/tools.mat/) General purpose toolkit to analyze Java heap dumps
+	- [Eclipse Memory Analyzer](https://github.com/eclipse-mat/mat) (https://projects.eclipse.org/projects/tools.mat/) General purpose toolkit to analyze Java heap dumps
   - [Spotless](https://github.com/diffplug/spotless) (https://plugins.gradle.org/plugin/com.diffplug.spotless) Keeps code formatting 'spotless'
   - [Palantir](https://github.com/palantir/palantir-java-format) (https://github.com/palantir/palantir-java-format) Java code format extended with Google Style and spotless support
 - [Quarkus](https://github.com/quarkusio/quarkus) (https://quarkus.io/guides) "Supersonic Subatomic Java" A Kubernetes Native Java stack tailored for OpenJDK HotSpot and GraalVM, crafted from the best of breed Java libraries and standards
@@ -380,7 +378,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
   - [quarkus-smallrye-health](https://quarkus.io/guides/smallrye-health): health check and liveness, readiness probes
   - [quarkus-grpc](https://quarkus.io/guides/grpc): grpc support
   - [quarkus-smallrye-openapi](https://quarkus.io/guides/openapi-swaggerui): openapi support (swagger)
-  - [quarkus-micrometer-registry-prometheus](https://quarkus.io/guides/micrometer): micrometer support for metrics through prometheus
+  - [quarkus-micrometer-registry-prometheus](https://quarkus.io/guides/telemetry-micrometer): micrometer support for metrics through prometheus
   - [quarkus-rest](https://quarkus.io/guides/rest): REST support
   - [quarkus-arc](https://quarkus.io/guides/cdi): dependency injection
   - [quarkus-junit5](https://quarkus.io/guides/getting-started-testing): testing support with junit (add io.restassured)
@@ -389,7 +387,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
   - [quarkus-kubernetes](https://quarkus.io/guides/kubernetes): kubernetes manifest generation and native integration
   - [quarkus-config](https://quarkus.io/guides/config-reference): externalized configuration support
   - [quarkus-smallrye-fault-tolerance](https://quarkus.io/guides/smallrye-fault-tolerance): resilience patterns (circuit breaker, fallback, etc.)
-  - [quarkus-security](https://quarkus.io/guides/security): security features and role-based access control
+  - [quarkus-security](https://quarkus.io/guides/security-overview-concept): security features and role-based access control
   - [quarkus-oidc](https://quarkus.io/guides/security-openid-connect): OpenID Connect authentication and authorization
   - [quarkus-hibernate-validator](https://quarkus.io/guides/validation): bean validation support
   - [quarkus-scheduler](https://quarkus.io/guides/scheduler): task scheduling capabilities
@@ -410,9 +408,9 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 - [Rust Documentation](https://doc.rust-lang.org/book/) Rust Language books and tutorials
 - [Rust by Example](https://doc.rust-lang.org/rust-by-example/) Rust by Example
 - [Inside Rust Blog](https://blog.rust-lang.org/) Rust Language blog
-- [evcxr](https://github.com/evcxr/evcxr/tree/main/evcxr_repl) () A Rust REPL using the evxcr evaluation context
+- [evcxr](https://github.com/evcxr/evcxr/tree/main/evcxr_repl) A Rust REPL using the evcxr evaluation context
 - Formatting and Linting:
-	- [clippy](https://github.com/rust-lang/rust-clippy) ([clippy](https://rust-lang.github.io/rust-clippy/)) A collection of lints to catch common mistakes and improve your [Rust](https://github.com/rust-lang/rust) code.
+	- [clippy](https://github.com/rust-lang/rust-clippy) ([clippy](https://clippy.rust-lang.org/)) A collection of lints to catch common mistakes and improve your [Rust](https://github.com/rust-lang/rust) code.
 - Serialization:
 	- [serde](https://github.com/serde-rs/serde) ([serde](https://crates.io/crates/serde)): serialization/deserialization
 - Web:
@@ -422,7 +420,7 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 	- [actix-web](https://github.com/actix/actix-web) ([actix-web](https://crates.io/crates/actix-web)) - [Documentation](https://actix.rs/) - A powerful, pragmatic, and extremely fast web framework for Rust.
 - Arduino:
 	- [embedded-hal](https://github.com/rust-embedded/embedded-hal) ([embedded-hal](https://crates.io/crates/embedded-hal)) - [Documentation](https://docs.rs/embedded-hal/) - A set of traits for writing embedded hardware drivers in Rust.
-	- [avr-rust](https://github.com/avr-rust/avr-rust) - [avr](https://crates.io/crates/avr) - [Documentation](https://docs.rs/avr/) - A Rust compiler for AVR microcontrollers, enabling Rust development on Arduino platforms.
+	- [avr target](https://doc.rust-lang.org/rustc/platform-support/avr-none.html) - AVR support built into the Rust compiler (replaces the avr-rust fork), enabling Rust development on Arduino platforms.
 
 #### Zig
 
@@ -439,14 +437,14 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 ### EduTech
 
 - [IntelliJ EduTools Plugin](https://plugins.jetbrains.com/plugin/10081-jetbrains-academy):
-  - [Educator Start Guide](https://www.jetbrains.com/help/education/educator-start-guide.html): NB : JPGs, MP4s etc. work as well within IntelliJ
+  - [Educator Start Guide](https://plugins.jetbrains.com/plugin/10081-jetbrains-academy/docs): NB : JPGs, MP4s etc. work as well within IntelliJ
 - [VideoScribe](https://www.videoscribe.co/en/) Create video diagrams / animated explainer videos for tutorials.
 - [carbon.now.sh](https://carbon.now.sh/) Simulated/Generated CLI / Code Screenshots (online)
 - [carbon-now-cli](https://github.com/mixn/carbon-now-cli) Generated Code/Command line screenshots from the terminal
   - High quality animated screencasts:
     - GIFs: [asciinema](https://github.com/asciinema/asciinema) (https://asciinema.org/) free and open source solution for recording terminal sessions and sharing them
     - SVG: [svg-term-cli](https://github.com/marionebl/svg-term-cli) Share terminal sessions as razor-sharp animated SVG
-- [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) (https://www.screentogif.com/) Free screen recording tool for Windows
+- [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) Free screen recording tool for Windows
 - [SnagIt](https://www.techsmith.com/screen-capture.html) Fully-featured screen capture tool (PAID)
 - [CodeFlask](https://github.com/kazzkiq/CodeFlask) / [codeflask.io](https://kazzkiq.github.io/CodeFlask/) A micro code-editor for awesome web pages - allows you to add interactive code to web pages. 
 - [Prism](https://github.com/PrismJS/prism) [prismjs.com](https://prismjs.com/) Lightweight, robust, elegant syntax highlighting for websites
@@ -458,14 +456,13 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 #### IntelliJ / IDEA IDE
 
 - Plugins:
-  - [Cody AI](https://plugins.jetbrains.com/plugin/9682-cody-ai-code-assistant) Cody AI and Code Search for IntelliJ
+  - [Cody AI](https://plugins.jetbrains.com/plugin/9682-cody-ai-code-assistant) Cody AI and Code Search for IntelliJ (enterprise accounts only)
   - [GREP Console](https://plugins.jetbrains.com/plugin/7125-grep-console) GREP the console in IntelliJ
   - [GitToolBox](https://plugins.jetbrains.com/plugin/7499-gittoolbox) Git integration for IntelliJ (e.g. Git Graph)
   - [Vim](https://plugins.jetbrains.com/plugin/164-ideavim) Vim emulation plugin for IntelliJ
 - Themes:
   - [Material Theme UI](https://plugins.jetbrains.com/plugin/8006-material-theme-ui) Material Theme UI for IntelliJ (esp. Palenight, Moonlight)
   - [Atom Material Icons](https://plugins.jetbrains.com/plugin/10044-atom-material-icons) Atom Material Icons for IntelliJ
-  - [IdeaVim](https://plugins.jetbrains.com/plugin/164-ideavim) Vim emulation plugin for IntelliJ
   - [.env](https://plugins.jetbrains.com/plugin/9525--env-files) .env file support for IntelliJ
   - [Rainbow Brackets](https://plugins.jetbrains.com/plugin/10080-rainbow-brackets) Rainbow Brackets for IntelliJ
   - [SonarQube for IDEA](https://plugins.jetbrains.com/plugin/7973-sonarqube-for-ide) SonarQube for IntelliJ (formerly SonarLint)
@@ -482,14 +479,9 @@ Personally curated and opinionated collection of awesome engineering, coding & s
   brew install neovim
   ```
   - Plugins:
-    - AI Assistants:
-      - [Cody](https://github.com/sourcegraph/sg.nvim) (https://sourcegraph.com/cody) Code search/navigation and ai assistance plugin for NeoVim
-        - [Installation](https://sourcegraph.com/docs/cody/clients/install-neovim)
-      - [Codeium](https://github.com/Exafunction/codeium.vim) (https://codeium.com/) AI assistants for Vim
-        - [Installation](https://codeium.com/vim_tutorial?page=install)
-    - [Lazy](https://github.com/folke/lazy.nvim) (https://www.lazyvim.org/installation) Plugin/package manager for neovim
+    - [Lazy](https://github.com/folke/lazy.nvim) (https://lazy.folke.io/installation) Plugin/package manager for neovim
     - [Lualine](https://github.com/nvim-lualine/lualine.nvim) (https://github.com/nvim-lualine/lualine.nvim) A blazing fast and easy to configure neovim statusline plugin written in pure lua
-    - [Mason](https://github.com/williamboman/mason.nvim) (https://github.com/williamboman/mason.nvim) Package manager for neovim for language servers, formatters
+    - [Mason](https://github.com/mason-org/mason.nvim) (https://github.com/mason-org/mason.nvim) Package manager for neovim for language servers, formatters
       - [terraform-lsp](https://github.com/hashicorp/terraform-ls) (https://github.com/hashicorp/terraform-ls) Terraform Language Server for Neovim
     - [Nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) (https://github.com/neovim/nvim-lspconfig) Quickstart configurations for the Nvim LSP client
     - [Oil](https://github.com/stevearc/oil.nvim) A file explorer that lets you edit your filesystem like a normal Neovim buffer
@@ -509,22 +501,21 @@ Personally curated and opinionated collection of awesome engineering, coding & s
 
 - [VS Code](https://github.com/microsoft/vscode) (https://code.visualstudio.com/) Code editor redefined and optimized for building and debugging modern applications
 - VS Code Forks:
-  - [Cursor](https://github.com/getcursor/cursor) (https://www.cursor.sh/) AI-assisted coding
-  - [Windsurf](https://windsurf.com/) (http://windsurf.com/) Agentic AI coding
+  - [Cursor](https://github.com/cursor/cursor) (https://cursor.com/) AI-assisted coding
+  - [Devin Desktop](https://devin.ai/desktop) (formerly Windsurf) Agentic AI coding
 - Plugins: [Awesome VS Code](https://github.com/viatsko/awesome-vscode)
 
   - [Polacode](https://github.com/octref/polacode) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=pnp.polacode)) Produce screenshots of code/files in VS Code
-  - [GitLens](https://github.com/eamodio/vscode-gitlens) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)) Supercharge the Git capabilities built into Visual Studio Code
+  - [GitLens](https://github.com/gitkraken/vscode-gitlens) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)) Supercharge the Git capabilities built into Visual Studio Code
   - [GitHub Pull Requests](https://github.com/Microsoft/vscode-pull-request-github) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github)) GitHub Pull Requests and Issues
   - [Markdown All in One](https://github.com/yzhang-gh/vscode-markdown) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)) All you need to write Markdown (keyboard shortcuts, table of contents, auto preview and more)
   - [Jira and Bitbucket](https://bitbucket.org/atlassianlabs/atlascode.git/src) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=Atlassian.atlascode)) Connect to Jira and Bitbucket
   - [CSS Peek](https://github.com/pranaygp/vscode-css-peek) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek)) Peek into CSS
   - [C++](https://github.com/Microsoft/vscode-cpptools) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)) C/C++ IntelliSense, debugging, and code browsing.
-  - [C#](https://github.com/OmniSharp/omnisharp-vscode) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)) C# support for Visual Studio Code
+  - [C#](https://github.com/dotnet/vscode-csharp) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)) C# support for Visual Studio Code
   - [Gleam](https://github.com/gleam-lang/vscode-gleam) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=Gleam.gleam)) Gleam language support for VS Code
-  - [Draw.io](https://github.com/hediet/vscode-drawio) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio) draw.io diagramming support directly offline in VS Code
+  - [Draw.io](https://github.com/hediet/vscode-drawio) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio)) draw.io diagramming support directly offline in VS Code
   - Java (Bundle): ([Marketplace](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)) Java Support
-  - [Instant Markdown](https://github.com/yzhang-gh/vscode-markdown) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)) All you need to write Markdown (keyboard shortcuts, table of contents, auto preview and more)
   - [Peacock](https://github.com/johnpapa/vscode-peacock) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=johnpapa.vscode-peacock)) Peacock makes it easy to switch between your editor theme colors
   - [Python](https://github.com/Microsoft/vscode-python) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-python.python)) Python support for Visual Studio Code
   - [Prisma](https://github.com/prisma/language-tools) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma)) Adds syntax highlighting, formatting, auto-completion, jump-to-definition and linting for .prisma files.
@@ -532,29 +523,26 @@ Personally curated and opinionated collection of awesome engineering, coding & s
   - [TailwindCSS Intellisense](https://github.com/tailwindlabs/tailwindcss-intellisense) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)) Intelligent Tailwind CSS tooling (essential)
   - [Tailwind Docs](https://github.com/austenc/vscode-tailwind-docs) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=austenc.tailwind-docs)) Go to Tailwind docs directly from the code editor
   - [Todo Tree](https://github.com/Gruntfuggly/todo-tree) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)) Show TODO, FIXME, etc. comments in a tree view
-  - [Docker](https://github.com/microsoft/vscode-docker) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)) Docker extension for Visual Studio Code
+  - [Container Tools](https://github.com/microsoft/vscode-containers) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-containers)) Container extension for Visual Studio Code (replaces the Docker extension)
   - [PlantUML](https://github.com/qjebbs/vscode-plantuml) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml)) PlantUML integration for Visual Studio Code
   - [Prettier](https://github.com/prettier/prettier-vscode) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)) Opinionated code formatter for JS./TS
   - [Rust](https://github.com/rust-lang/rust-analyzer) ([Marketpace](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)) Rust language support for Visual Studio Code
-  - [Settings Sync](https://github.com/shanalikhan/code-settings-sync) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync)) Synchronize Settings, Snippets, Themes, File Icons, Launch, Keybindings, Workspaces and Extensions Across Multiple Machines Using GitHub Gist.
   - [Sonarlint](https://github.com/SonarSource/sonarlint-vscode) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode)) SonarLint for Visual Studio Code
-  - [Terraform](https://github.com/mauve/vscode-terraform) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=mauve.terraform)) Terraform for Visual Studio Code
   - [Hashicorp Terraform](https://github.com/hashicorp/vscode-terraform) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform)) Terraform for Visual Studio Code
   - [Vim](https://github.com/VSCodeVim/Vim): ([Marketplace](https://marketplace.visualstudio.com/items?itemName=vscodevim.vim)) Vim emulation plugin for VS Code
   - [VSCode Icons](https://github.com/vscode-icons/vscode-icons) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons)) Icons for Visual Studio Code
   - [VisualVM](https://github.com/oracle/visualvm) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=oracle-labs-graalvm.visualvm-vscode)) Integrates the [VisualVM](https://visualvm.github.io/ "https://visualvm.github.io") monitoring and troubleshooting tool into Visual Studio Code
   - [ESLint](https://github.com/Microsoft/vscode-eslint) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)) Integrate ESLint into VS Code
-  - [Zig](https://github.com/ziglang/vscode-zig) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=ziglang.vscode-zig)) Zig Language support for VS Code
+  - [Zig](https://codeberg.org/ziglang/vscode-zig) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=ziglang.vscode-zig)) Zig Language support for VS Code
   - [Swift](https://github.com/swiftlang/vscode-swift) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode)) Swift language support for VS Code including debugging, code completion, and package management
 
 - AI Assistants:
 
-  - [Cody](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai) AI code assistant by the sourcegraph folks with a free tier, even has natural language code search
-  - [Codeium](https://marketplace.visualstudio.com/items?itemName=Codeium.codeium) 'Free Forever' code assistant - intelligently generates code as you type comments or use chat
+  - [Cody](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai) AI code assistant by the sourcegraph folks (enterprise accounts only), even has natural language code search
   - [Claude Code](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code) ([GitHub](https://github.com/anthropics/claude-code)) Anthropic's agentic coding assistant with deep codebase understanding
 
 - Themes:
-  - [PaleNight (Material Theme)](https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-material-theme) Material theme (esp. Palenight) is generally awesome
+  - [PaleNight (Material Theme)](https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-material-theme) (deprecated, now Vira Theme) Material theme (esp. Palenight) is generally awesome
   - [Fairyfloss](https://marketplace.visualstudio.com/items?itemName=nopjmp.fairyfloss) About as far from dark mode themes as I am willing to go. Cozy much?
 
 ### Testing
